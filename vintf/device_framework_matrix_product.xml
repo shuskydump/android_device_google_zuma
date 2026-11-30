@@ -124,7 +124,7 @@
     </hal>
     <hal format="aidl">
         <name>com.google.hardware.pixel.display</name>
-        <version>23</version>
+        <version>16-23</version>
         <interface>
             <name>IDisplay</name>
             <instance>default</instance>
@@ -283,6 +283,7 @@
     </hal>
     <hal format="aidl">
         <name>vendor.google.plat_security</name>
+        <version>1</version>
         <interface>
             <name>ISecureTimestamp</name>
             <instance>default</instance>
@@ -318,7 +319,7 @@
     </hal>
     <hal format="aidl">
         <name>vendor.google.wireless_charger</name>
-        <version>7-8</version>
+        <version>1-8</version>
         <interface>
             <name>IWirelessCharger</name>
             <instance>default</instance>
@@ -326,7 +327,7 @@
     </hal>
     <hal format="aidl">
         <name>vendor.google.wireless_charger.service</name>
-        <version>2-3</version>
+        <version>1-3</version>
         <interface>
             <name>IWlcService</name>
             <instance>default</instance>
